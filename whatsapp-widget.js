@@ -13,6 +13,14 @@
       '<span class="wa-widget-label">Chat on WhatsApp</span>' +
       '</a>';
     document.body.appendChild(wrap);
+
+    // Sticky mobile Call + WhatsApp bar (Kolkata call conversion).
+    var bar = document.createElement('div');
+    bar.className = 'mobile-call-bar';
+    bar.innerHTML =
+      '<a class="mcb-call" href="tel:+919051517176" aria-label="Call Weston Engineers, Kolkata">Call Now</a>' +
+      '<a class="mcb-wa" href="https://wa.me/' + NUMBER + '?text=' + encodeURIComponent(MESSAGE) + '" target="_blank" rel="noopener" aria-label="WhatsApp Weston Engineers, Kolkata">WhatsApp</a>';
+    document.body.appendChild(bar);
   }
 
   if (document.readyState === 'loading') {

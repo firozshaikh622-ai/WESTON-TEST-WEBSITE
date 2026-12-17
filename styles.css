@@ -758,3 +758,20 @@ h1, h2, h3, h4 { font-family: 'Playfair Display', serif; font-weight: 700; }
 .article-body ul.sources li { font-size: 1.35rem; }
 .article-body .sample-flag { border: 1px solid var(--border); background: var(--ink-soft); padding: 1.2rem 1.6rem; }
 .article-body ol.q-list li { margin-bottom: 1.2rem; }
+
+/* Sticky mobile Call + WhatsApp bar */
+.mobile-call-bar { display: none; }
+@media (max-width: 640px) {
+  .mobile-call-bar {
+    display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 95;
+    box-shadow: 0 -4px 16px rgba(0,0,0,0.35);
+  }
+  .mobile-call-bar a {
+    flex: 1; text-align: center; padding: 1.5rem 1rem;
+    font-size: 1.6rem; font-weight: 700; color: #fff; text-decoration: none;
+  }
+  .mobile-call-bar .mcb-call { background: var(--gold); color: var(--ink); }
+  .mobile-call-bar .mcb-wa { background: var(--whatsapp); }
+  .wa-widget { bottom: 8.5rem; }
+  body { padding-bottom: 5.6rem; }
+}
